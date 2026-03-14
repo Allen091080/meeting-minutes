@@ -2,6 +2,7 @@
 
 > 会议纪要自动整理技能 — 把录音转写、口述或聊天记录整理成专业会议纪要，自动提取 Action Items、责任人、截止日期。
 
+[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/Allen091080/meeting-minutes/releases/tag/v1.0.0)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://python.org)
 [![Platform](https://img.shields.io/badge/Platform-macOS%20%7C%20Linux%20%7C%20Windows-lightgrey)](.)
